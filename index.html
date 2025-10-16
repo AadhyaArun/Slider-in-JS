@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Carousal</title>
+    <style>
+        body {
+            background-color: azure;
+        }
+        h1 {
+            text-align: center;
+            text-decoration: underline;
+            text-transform: capitalize;
+        }
+        .carousal-container {
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            height: 300px;
+        }
+        .myslides {
+            display: none;
+            max-height: 100%;
+            max-width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h1> My favourite Places </h1>
+    <div class="carousal-container">
+        <img class="myslides" src="pic 1.jpeg" height="300" width="300" alt="slide 1">
+        <img class="myslides" src="pic2.jpeg" height="300" width="300" alt="slide 2">
+        <img class="myslides" src="pic3.jpeg" height="300" width="300" alt="slide 3">
+        <img class="myslides" src="pic4.jpeg" height="300" width="300" alt="slide 4">
+    </div>
+    <script src= "script.js"></script>
+</body>
+</html>
